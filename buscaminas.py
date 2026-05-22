@@ -5,7 +5,7 @@ from tkinter import messagebox
 # CONFIGURACIÓN
 FILAS = 10
 COLUMNAS = 10
-MINAS = 5
+MINAS = 15
 
 class Buscaminas:
     def __init__(self, root):
